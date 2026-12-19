@@ -1,4 +1,8 @@
 {
   "fw_version": "1.0.2",
   "app_version": "1.0.1"
+  "rpm": "1.0.2",
+  "deb": "1.0.2",
+  "arch": "1.0.2",
+  "dashboard": "1.0.1"
 }
