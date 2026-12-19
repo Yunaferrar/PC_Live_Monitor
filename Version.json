@@ -1,6 +1,6 @@
 {
   "fw_version": "1.0.2",
-  "app_version": "1.0.1"
+  "app_version": "1.0.1",
   "rpm": "1.0.2",
   "deb": "1.0.3",
   "arch": "1.0.2",
