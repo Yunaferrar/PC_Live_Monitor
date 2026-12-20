@@ -2,7 +2,7 @@
   "fw_version": "1.0.2",
   "app_version": "1.0.1",
   "linux_version": "1.0.5",
-  "dashboard_version": "1.0.3"
+  "dashboard_version": "1.0.3",
   "rpm": "1.0.4",
   "deb": "1.0.4",
   "arch": "1.0.4",
