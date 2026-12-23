@@ -3,7 +3,7 @@
   "app_version": "1.0.1",
   "linux_version": "1.0.9",
   "dashboard_version": "1.0.5",
-  "rpm": "1.0.9",
-  "deb": "1.0.9",
+  "rpm": "1.1.0",
+  "deb": "1.1.0",
   "arch": "1.0.9"
 }
